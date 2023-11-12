@@ -1,0 +1,63 @@
+<html>
+<head>
+    <title>Bouattoura's Top Agents Teams</title>
+    <style>
+        body {
+            background-color: black;
+            color: white;
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 16px;
+        }
+        h1 {
+            text-align: center;
+            padding: 20px;
+        }
+        p {
+            text-align: justify;
+            padding: 0 20px;
+        }
+        form {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+        }
+        input[type="submit"] {
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Bouattoura's Top Agents Teams</h1>
+    <p>In the shadowy corridors of the clandestine algebra class...</p>
+    <form id="agent-form">
+        <label for="fname">Enter your first name:</label>
+        <input type="text" id="fname" name="fname" required>
+
+        <label for="lname">Enter your last name:</label>
+        <input type="text" id="lname" name="lname" required>
+
+        <label for="period">Enter your period number:</label>
+        <input type="number" id="period" name="period" required>
+
+        <input type="submit" value="Submit">
+    </form>
+    <p>Your mission, should you decide to embrace it...</p>
+    <p>The linear equation for the naming of agents is:</p>
+    <p>Agent Name = "Agent pX" + (Period Number) + Unique Identifier Code</p>
+    <p>Are you ready to decipher your agent name, Agent?</p>
+    <script>
+        document.getElementById('agent-form').addEventListener('submit', function(event) {
+            event.preventDefault();
+            var fname = document.getElementById('fname').value;
+            var lname = document.getElementById('lname').value;
+            var period = document.getElementById('period').value;
+            var agentNumber = "X" + period;
+            for (var i = 0; i < 3 && i < fname.length; i++) {
+                agentNumber += fname.charCodeAt(i);
+            }
+            alert("Your agent number is: " + agentNumber);
+        });
+    </script>
+</body>
+</html>
